@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - My Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #FFA500, #FFFF00, #FFFFFF, #000000);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #000000;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        header {
+            background-color: #000000;
+            color: #FFA500;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-bottom: 5px solid #FFFF00;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: #FFA500;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFFF00;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px #FFA500;
+        }
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        .home .welcome {
+            flex: 1;
+            padding: 20px;
+        }
+        .home .welcome h1 {
+            font-size: 3em;
+            color: #FFA500;
+            text-shadow: 2px 2px #FFFF00;
+        }
+        .home .image {
+            flex: 1;
+            text-align: center;
+            position: relative;
+        }
+        .home .image img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 10px solid #FFA500;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            transition: transform 0.3s;
+        }
+        .home .image img:hover {
+            transform: rotate(5deg) scale(1.05);
+        }
+        .home .image::before {
+            content: "";
+            font-size: 50px;
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            color: #FFFF00;
+        }
+        .home .socials {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+        }
+        .home .socials img {
+            width: 50px;
+            margin: 0 15px;
+            transition: all 0.3s;
+        }
+        .home .socials img:hover {
+            transform: scale(1.2);
+            filter: brightness(1.5);
+        }
+        .home button {
+            background: linear-gradient(45deg, #FFA500, #FFFF00);
+            color: #000000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+        }
+        .home button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+        footer {
+            background-color: #000000;
+            color: #FFA500;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 5px solid #FFFF00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html"> Home</a></li>
+                <li><a href="profile.html"> Profile</a></li>
+                <li><a href="portfolio.html"> Portfolio</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+	<br><br>
+    <section class="home">
+        <div class="welcome">
+            <h1>Welcome to My Profile</h1>
+            <p><strong>Hello! I'm Jason Marcelino.&nbsp; &nbsp; &nbsp;<br>
+Selamat datang di situs web saya<br>
+tempat Anda bisa menjelajahi perjalanan, <br>
+keahlian, dan karya-karya saya.</strong></p>
+            <div class="socials"> <a href="https://api.whatsapp.com/send/?phone=+6289602216707&text&type=phone_number&app_absent=0&wame_ctl=1https://api.whatsapp.com/send/?phone=+6289602216707&text&type=phone_number&app_absent=0&wame_ctl=1" target="_blank"><img src="logo waa.png" alt="WhatsApp"></a>
+              <a href="https://www.instagram.com/jeyzen9?igsh=eTh3b2oyOG5xZXZp" target="_blank"><img src="Instagram-Logo-PNG.png" alt="TikTok"></a>
+              <a href="https://vt.tiktok.com/ZSUcLGvBu/" target="_blank"><img src="logo tiktok.png" alt="Instagram"></a>
+              <a href="https://maps.app.goo.gl/BWbVedczbcAY4QvV7" target="_blank"><img src="pngtree-pin-map-location-icon-logo-symbol-vector-design-transparent-background-free-png-image_9175513.png" alt="Location"></a>
+            </div>
+            <button onclick="window.location.href='profile.html'">Explore Now! </button>
+        </div>
+        <div class="image">
+            <img src="WhatsApp Image 2025-10-12 at 17.40.09.jpeg" alt="Your Face">
+        </div>
+    </section>
+
+    <footer>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+    </footer>
+</body>
+</html>

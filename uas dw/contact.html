@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Purity & Luxe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+		
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #FFA500, #FFFF00, #FFFFFF, #000000);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #000000;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        header {
+            background:#000000;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-bottom: 5px solid #FFFF00;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: #FFA500;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFFF00;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px #FFA500;
+        }
+        .contact {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .contact .top {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-bottom: 50px;
+        }
+        .contact .map, .contact .details {
+            flex: 1;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            padding: 30px;
+            margin: 0 10px;
+            border: 5px solid #FFA500;
+            transition: transform 0.3s;
+        }
+        .contact .map:hover, .contact .details:hover {
+            transform: translateY(-10px);
+        }
+        .contact .map iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 15px;
+        }
+        .contact .socials {
+            text-align: center;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            padding: 30px;
+            width: 100%;
+            border: 5px solid #FFFF00;
+        }
+        .contact .socials img {
+            width: 60px;
+            margin: 0 20px;
+            transition: transform 0.3s;
+        }
+        .contact .socials img:hover {
+            transform: scale(1.2);
+        }
+        footer {
+            background: #000000;
+            color: #FFA500;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 5px solid #FFFF00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="contact">
+        <div class="top">
+            <div class="map">
+                <h2>Location</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.3188938021035!2d107.57940479999999!3d-6.9716537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e92b9d175c83%3A0x267d9d8da0ca5c76!2sPermata%20Kopo!5e0!3m2!1sid!2sid!4v1764044873665!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="details">
+                <h2>Contact Details</h2>
+                <p data-start="162" data-end="280">📍 <strong data-start="165" data-end="177">Location</strong><br data-start="177" data-end="180">
+                  Permata Kopo, Jl. Pangauban No.42,<br data-start="214" data-end="217">
+                  Sayati, Kec. Margahayu,<br data-start="240" data-end="243">
+                  Kabupaten Bandung, Jawa Barat 40228</p>
+            <p data-start="282" data-end="313">📞 <strong data-start="285" data-end="294">Phone</strong><br data-start="294" data-end="297">
+                0896-0221-6707</p>
+              <p data-start="315" data-end="361">📧 <strong data-start="318" data-end="327">Email</strong><br data-start="327" data-end="330">
+                <a data-start="330" data-end="359" rel="noopener">jason.marcelino.937@gmail.com<span aria-hidden="true"> </span></a></p>
+			  
+		    <section>
+                <h2>Formulir Kontak</h2>
+                <form id="contact-form" style="margin-top: 20px;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">
+                        <div>
+                            <label for="name" style="display: block; margin-bottom: 5px; font-weight: bold;">Nama Lengkap</label>
+                            <input type="text" id="name" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        </div>
+                        <div>
+                            <label for="email" style="display: block; margin-bottom: 5px; font-weight: bold;">Email</label>
+                            <input type="email" id="email" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        </div>
+                    </div>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <label for="subject" style="display: block; margin-bottom: 5px; font-weight: bold;">Subjek</label>
+                        <input type="text" id="subject" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                    </div>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <label for="message" style="display: block; margin-bottom: 5px; font-weight: bold;">Pesan</label>
+                        <textarea id="message" rows="5" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;"></textarea>
+                    </div>
+                    
+                    <button type="submit" style="background: #3498db; color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; font-weight: bold; transition: background 0.3s;">Kirim Pesan</button>
+                </form>
+			  </section>
+          </div>
+			
+        </div>
+       
+</section>
+
+
+    <footer>
+	<div class="col-sm-3">	
+     <div class="socials">
+            <a href="https://api.whatsapp.com/send/?phone=+6289602216707&text&type=phone_number&app_absent=0&wame_ctl=1https://api.whatsapp.com/send/?phone=+6289602216707&text&type=phone_number&app_absent=0&wame_ctl=1" target="_blank"><img src="logo waa.png" alt="WhatsApp" width="80" height="83"></a>
+            <a href="https://vt.tiktok.com/ZSUcLGvBu/" target="_blank"><img src="logo tiktok.png" alt="TikTok" width="80" height="81"></a>
+            <a href="https://www.instagram.com/jeyzen9?igsh=eTh3b2oyOG5xZXZp" target="_blank"><img src="Instagram-Logo-PNG.png" alt="Instagram" width="80" height="77"></a>
+        </div>
+		</div>
+    </footer>
+	
+	<script>
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Page navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Get the page to show
+                const pageId = link.getAttribute('data-page');
+                
+                // Hide all pages
+                document.querySelectorAll('.page').forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Show the selected page
+                document.getElementById(pageId).classList.add('active');
+                
+                // Update active nav link
+                document.querySelectorAll('.nav-link').forEach(navLink => {
+                    navLink.classList.remove('active');
+                });
+                link.classList.add('active');
+                
+                // Close mobile menu if open
+                navLinks.classList.remove('active');
+                
+                // Scroll to top
+                window.scrollTo(0, 0);
+            });
+        });
+        
+        // Logo click to go home
+        document.querySelector('.logo').addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show home page
+            document.getElementById('home').classList.add('active');
+            
+            // Update active nav link
+            document.querySelectorAll('.nav-link').forEach(navLink => {
+                navLink.classList.remove('active');
+            });
+            document.querySelector('.nav-link[data-page="home"]').classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        });
+        
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Terima kasih! Pesan Anda telah dikirim. Saya akan membalasnya segera.');
+            document.getElementById('contact-form').reset();
+        });
+    </script>
+</body>
+</html>

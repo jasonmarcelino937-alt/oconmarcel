@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - My Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #FFA500, #FFFF00, #FFFFFF, #000000);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #000000;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        header {
+            background-color: #000000;
+            color: #FFA500;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            border-bottom: 5px solid #FFFF00;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: #FFA500;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFFF00;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px #FFA500;
+        }
+        .portfolio {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .portfolio h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #FFA500;
+            text-shadow: 2px 2px #FFFF00;
+        }
+        .portfolio .photos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .portfolio .photos div {
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .portfolio .photos div:hover {
+            transform: scale(1.05);
+        }
+        .portfolio .photos img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .portfolio .video {
+            margin-top: 50px;
+            text-align: center;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+        .portfolio .video:hover {
+            transform: translateY(-10px);
+        }
+        .portfolio .video video {
+            width: 95%; /* Lebih besar dari sebelumnya */
+            height: 600px; /* Tinggi diperbesar untuk frame besar */
+            border-radius: 15px;
+            border: 5px solid #FFA500;
+        }
+        footer {
+            background-color: #000000;
+            color: #FFA500;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 5px solid #FFFF00;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="portfolio">
+        <h2>My Portfolio </h2>
+      <p>&nbsp;</p>
+<div class="photos">
+      <div>
+          <img src="WhatsApp Image 2025-11-25 at 09.13.39.jpeg" alt="Photo 1">
+          <blockquote>
+            <p>&nbsp; Foto saya hasil dari edit menggunakan Lightroom&nbsp;</p>
+          </blockquote>
+      </div>
+      <div>
+          <img src="WhatsApp Image 2025-11-29 at 09.40.33.jpeg" alt="Photo 2">
+          <blockquote>
+            <p>&nbsp; Hasil dari saya edit melaalui `piscart&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+          </blockquote>
+      </div>
+      <div>
+          <img src="WhatsApp Image 2025-11-25 at 10.28.05.jpeg" alt="Photo 3">
+          <blockquote>
+            <p>&nbsp; Hasil dari saya foto, dan saya edit lagi&nbsp; di Lightroom.&nbsp; &nbsp;</p>
+          </blockquote>
+      </div>
+      <div>
+          <img src="WhatsApp Image 2025-11-29 at 10.05.42.jpeg" alt="Photo 4">
+          <blockquote>
+            <p>Hasil dari saya foto saat perpisahan&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+          </blockquote>
+      </div>
+      <div>
+          <img src="WhatsApp Image 2025-11-29 at 10.05.43 (1).jpeg" alt="Photo 5">
+          <blockquote>
+            <p>Hasil dari saya foto, sedang game perpisahan&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+          </blockquote>
+      </div>
+      <div>
+          <img src="WhatsApp Image 2025-11-29 at 10.05.43.jpeg" alt="Photo 6">
+          <blockquote>
+            <p>Hasil dari saya foto, sedang menyaksikan vidio perpisahan&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+          </blockquote>
+      </div>
+    </div>
+      <div class="video">
+    <iframe 
+        width="560" 
+        height="315" 
+        src="https://www.youtube.com/embed/qLM6Q8eCAJA?si=5E7CmSDVq0-3PWvS" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen>
+    </iframe>
+    
+    <p>Hasil dari rekaman saya, video angkatan 29&nbsp; &nbsp;&nbsp;</p>
+</div>
+    </section>
+
+    <footer>
+      <p>&nbsp;</p>
+      <p>&nbsp; </p>
+</footer>
+</body>
+</html>
